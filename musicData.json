@@ -1,0 +1,95 @@
+{
+  "albums": [
+    {
+      "id": "2000.11.07 - Jay",
+      "title": "Jay",
+      "artist": "周杰伦",
+      "year": "2000",
+      "date": "2000.11.07",
+      "cover": "2000.11.07 - Jay/封面.jpg",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/封面.jpg",
+      "songs": [
+        {
+          "id": 1,
+          "title": "可爱女人",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 01.可爱女人.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 01.可爱女人.mp3",
+          "trackNum": 1
+        },
+        {
+          "id": 2,
+          "title": "完美主义",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 02.完美主义.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 02.完美主义.mp3",
+          "trackNum": 2
+        },
+        {
+          "id": 3,
+          "title": "星晴",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 03.星晴.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 03.星晴.mp3",
+          "trackNum": 3
+        },
+        {
+          "id": 4,
+          "title": "娘子",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 04.娘子.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 04.娘子.mp3",
+          "trackNum": 4
+        },
+        {
+          "id": 5,
+          "title": "斗牛",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 05.斗牛.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 05.斗牛.mp3",
+          "trackNum": 5
+        },
+        {
+          "id": 6,
+          "title": "黑色幽默",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 06.黑色幽默.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 06.黑色幽默.mp3",
+          "trackNum": 6
+        },
+        {
+          "id": 7,
+          "title": "伊斯坦堡",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 07.伊斯坦堡.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 07.伊斯坦堡.mp3",
+          "trackNum": 7
+        },
+        {
+          "id": 8,
+          "title": "印地安老斑鸠",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 08.印地安老斑鸠.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 08.印地安老斑鸠.mp3",
+          "trackNum": 8
+        },
+        {
+          "id": 9,
+          "title": "龙卷风",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 09.龙卷风.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 09.龙卷风.mp3",
+          "trackNum": 9
+        },
+        {
+          "id": 10,
+          "title": "反方向的钟",
+          "duration": "0:00",
+          "file": "2000.11.07 - Jay/周杰伦 - 10.反方向的钟.mp3",
+          "cosUrl": "https://cdn.jsdelivr.net/gh/lnuxe/jay_music/2000.11.07 - Jay/周杰伦 - 10.反方向的钟.mp3",
+          "trackNum": 10
+        }
+      ]
+    }
+  ]
+}
